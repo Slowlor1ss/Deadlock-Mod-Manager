@@ -51,7 +51,7 @@ class ConfigManager:
         """Get weather we patched gameinfor.gi in the past"""
         return self.config.get("was_patched")
     
-    def set_was_pathed(self, is_patched):
+    def set_was_patched(self, is_patched):
         """Set weather we patched gameinfor.gi in the past"""
         self.config["was_patched"] = str(is_patched)
         self.save_config()
