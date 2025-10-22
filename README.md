@@ -71,3 +71,10 @@ Patching gameinfo.gi
     Add mod load order management
     Add mod conflict detection
     Add backup/restore functionality
+
+    Allow reordering as deadlock read in order of pack number
+
+    https://gamebanana.com/mods/625053 add some of these settings to misc,
+    also add these to misc https://discord.com/channels/1231286446472691825/1278366347910316112
+
+    Fix rar file format not working

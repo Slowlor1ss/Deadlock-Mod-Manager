@@ -297,9 +297,9 @@ class MainWindow(QMainWindow):
             else:
                 self.add_mod_tile(mod_name, mod_info)
             
-            # We remove mods in a second loop to avoid changing the mods list size while going over it
-            for mod in to_remove_mods:
-                self.config.remove_mod(mod_name)
+        # We remove mods in a second loop to avoid changing the mods list size while going over it
+        for mod in to_remove_mods:
+            self.config.remove_mod(mod)
     
     def add_mod_tile(self, mod_name, mod_info):
         """Add a mod tile to the UI"""
